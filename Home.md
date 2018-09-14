@@ -10,7 +10,7 @@ Installation instructions:
 Download from CAST Extend.
 
 # Usage:
-1. Create a new folder in you local and Copy all the files of CASTDB2ManifesttoDDL folder from the extension folder. 
+1. Create a new folder in you local and Copy all the files of binaries folder from the extension folder. 
 2. Copy the DB2 Manifest folder to the new folder.
 3. Create a new OUT folder.
 4. Open Windows PowerShell Command Prompt
