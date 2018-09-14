@@ -5,8 +5,9 @@ Use this extension to convert DB2 Manifest files to single DDL file.
 
 # Content
 
-Installation instructions
-Install like any other extension.
+Installation instructions:
+
+Download from CAST Extend.
 
 # Usage:
 1. Create a new folder in you local and Copy all the files of CASTDB2ManifesttoDDL folder from the extension folder. 
